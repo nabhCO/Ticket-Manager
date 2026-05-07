@@ -1,0 +1,5 @@
+ID,Name,Description,OrganizerID,Venue,Date_Time,Type,Max Ticket Tier,Open,Initial Economy Tickets,Intial Standard Tickets,IntialPlatinumTickets,InitialVIPTickets,Number of Economy Tickets,Number of Standard Tickets,Number of Platinum Tickets,Number of VIP Tickets,Economy Pricing,Standard Pricing,Platinum Pricing, VIP Pricing,Economy Status,Standard Status,Platinum Status,VIP Status
+0,Mini Football League Knockout Round 1,Find out who'll advance to the next round! America's most beloved football league for working professionals,1,Little Rock Stadium FL,Nov 15th 7PM-9PM,2,2,1,80,20,0,0,0,11,0,0,25,50,0,0,3,1,3,3
+1,Coding Workshop,Learn how to code in assembly! Super easy.,0,Ethan's Coffee Sterling VA,Nov 29th 2PM-5:30PM,5,1,1,25,0,0,0,0,0,0,0,25,0,0,0,4,3,3,3
+2,A coding workshop for those with fine taste and money,Python coding workshop for people with taste! An elegant workshop for an elegant language.,5,Robbie's Fine Dining,November 27th 5PM-9PM,5,4,1,50,40,30,20,50,39,30,9,35,50,75,90,1,1,1,2
+3,football game,football game,1,stadium,nov 15th 7pm-9m,2,4,1,100,50,25,10,100,50,25,10,20,30,40,50,1,1,1,1
